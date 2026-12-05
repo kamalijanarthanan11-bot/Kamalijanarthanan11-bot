@@ -30,7 +30,7 @@ Rajiv Gandhi College of Engineering and Technology
 Expected Graduation: 2027
 
 ### 🤝 Connect With Me
-- LinkedIn: Add your LinkedIn profile URL
+- LinkedIn: https://www.linkedin.com/in/kamali-janarthanan-1834a3305
 
 ---
 ⭐ Thanks for visiting my profile!
