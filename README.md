@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Kamali Janarthanan 👋
 
-<!--
-**kamalijanarthanan11-bot/Kamalijanarthanan11-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI/ML Engineer | B.Tech Computer Science Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a final-year Computer Science Engineering student graduating in 2027, interested in Artificial Intelligence, Machine Learning, and building practical technology solutions.
+
+### 🎯 Career Interests
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Data Science
+
+### 💻 Technical Skills
+- Programming: Python, C, C++
+- Database: MySQL
+- Web Technologies: HTML, CSS
+
+### 📚 Currently Learning
+- Python Programming
+- Machine Learning
+- Deep Learning
+- SQL
+- Data Structures and Algorithms
+
+### 🎓 Education
+B.Tech – Computer Science and Engineering  
+Rajiv Gandhi College of Engineering and Technology  
+Expected Graduation: 2027
+
+### 🤝 Connect With Me
+- LinkedIn: Add your LinkedIn profile URL
+
+---
+⭐ Thanks for visiting my profile!
